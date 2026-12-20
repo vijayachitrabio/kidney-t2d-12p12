@@ -14,6 +14,13 @@ Files in `results`:
 - `block1766_common_snp_set.csv` and `block1766_common_snps.txt`: block 1766 refitted with both references on the 572 SNPs shared by both (identical rsID, position and alleles), with each reference-specific fit for comparison.
 - `targeted_29_by_reference.csv`: the 29 targeted pair-block tests of the corrected selection with the 1000 Genomes regional reference and the UK Biobank reference, alongside the archived estimates.
 - `susie_ukb_vs_1kg_*.csv` and `susie_ld_quality.csv`: SuSiE colocalization at 12p12.1 with signed UK Biobank LD (read with the LAVA loader), its positive semidefinite projection, and 1000 Genomes LD on the same 2,672 SNPs, with LD quality checks.
+- `susie_panel_manifest.csv`: ordered manifest of the 2,672 SNPs in the final SuSiE panel (key, rsID, GRCh38 position, regional alleles, UK Biobank alleles and A2 frequency, sign factor, and per-trait allele frequency and sample size).
+- `susie_panel_hashes.tsv`: SHA-256 checksums of the ordered SNP ID list and of each LD matrix, ordered with the UK Biobank PSD matrix first (primary large-reference sensitivity), raw UK Biobank second (diagnostic), and 1000 Genomes third, together with minimum eigenvalue and count of eigenvalues above 1e-6.
+- `susie_prefilter_leads.csv`: minimum-p source lead for T2D, Renal, ccRCC, and T2DGGI recorded from the regional files before filtering, with each lead's presence and index in the final 2,672-SNP panel.
+- `susie_allele_check.csv`: allele-convention check on Renal `rs11534749` verifying that converting from regional `a1 = G` coding (`beta = -0.155235`) yields a positive beta for allele `T` (`OR = 1.168`).
+- `susie_kriging_residuals.csv`: variant-level `susieR::kriging_rss` conditional means, conditional variances, standardized residuals (`z_std_diff`), and allele-switch log-likelihood ratios for each trait and LD matrix, flagged for credible-set membership.
+- `susie_kriging_outliers.csv`: subset of `susie_kriging_residuals.csv` listing every variant with `|z_std_diff| > 3` and whether it lies in a credible set (none do).
+- `susie_signal_pairs_summary.csv`: summary of every SuSiE signal pair (including the second T2DGGI signal), ordered PSD first, raw UK Biobank diagnostic second, and 1000 Genomes third, with credible-set sizes and `PP.H3`/`PP.H4` at `p12 = 5e-6` and `1e-6`.
 
 `scripts/lava_ld_reference_comparison.R` produced the block 1766 common-SNP files and the 29 targeted tests; the LAVA messages it recorded are in `logs/ld_reference_followup_messages.txt`. `scripts/susie_ukb_ld.R` produced the SuSiE files. `scripts/summarize_ukb_scan.py` gives coarse disposition counts for both scans and lists any significant UK Biobank block other than LOC 1766.
 

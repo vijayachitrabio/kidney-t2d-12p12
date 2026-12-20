@@ -111,6 +111,61 @@ sets = {k: set(x.snp) for k, x in c.groupby(['panel', 'side', 'ld'])}
 for (panel, side, ld), v in sets.items():
     assert v == sets[(panel, side, '1000 Genomes EUR')], (panel, side, ld)
 
+# SuSiE QC outputs: ordered manifest/hashes, pre-filter leads, allele check, PSD ordering, kriging residuals, signal pairs
+ld_order = ['UK Biobank v1.1 PSD', 'UK Biobank v1.1', '1000 Genomes EUR']
+ld_roles = ['primary_large_ld_sensitivity', 'diagnostic_raw', 'reference_1kg']
+pm = pd.read_csv(R / 'susie_panel_manifest.csv')
+assert len(pm) == int(q.snps.iloc[0]) and pm['key'].is_unique and pm['pos_grch38'].is_monotonic_increasing
+assert (pm['panel_index'].to_numpy() == np.arange(1, len(pm) + 1)).all()
+id_sha = hashlib.sha256(('\n'.join(pm['key']) + '\n').encode()).hexdigest()
+ht = pd.read_csv(R / 'susie_panel_hashes.tsv', sep='\t')
+assert ht['ld'].tolist() == ld_order and ht['role'].tolist() == ld_roles
+assert (ht['n_snps'] == len(pm)).all() and (ht['id_list_sha256'] == id_sha).all() and ht['matrix_sha256'].nunique() == 3
+psd_row = ht.iloc[0]; raw_row = ht.iloc[1]
+assert psd_row['min_eigen'] > -1e-10 and int(psd_row['eigen_over_1e6']) == int(raw_row['eigen_over_1e6']) == 2207
+assert raw_row['min_eigen'] < 0
+
+pl = pd.read_csv(R / 'susie_prefilter_leads.csv')
+assert set(pl['trait']) == {'T2D', 'Renal', 'ccRCC', 'T2DGGI'} and pl['in_final_panel'].all()
+pm_idx = pm.set_index('panel_index')['key']
+for _, lr in pl.iterrows():
+    assert pm_idx.loc[int(lr['panel_index'])] == lr['key'], lr['trait']
+
+ac = pd.read_csv(R / 'susie_allele_check.csv')
+assert len(ac) == 1 and ac.iloc[0]['rsid'] == 'rs11534749' and bool(ac.iloc[0]['passed'])
+assert float(ac.iloc[0]['beta_for_T']) > 0 and abs(float(ac.iloc[0]['or_for_T']) - 1.168) < 0.002
+
+kr = pd.read_csv(R / 'susie_kriging_residuals.csv')
+assert len(kr) == 4 * 3 * len(pm)
+for tr_name, grp in kr.groupby('trait'):
+    assert grp['ld'].drop_duplicates().tolist() == ld_order, tr_name
+ko = pd.read_csv(R / 'susie_kriging_outliers.csv')
+kr_sub = kr[kr['z_std_diff'].abs() > 3].reset_index(drop=True)
+assert len(ko) == len(kr_sub) and (ko['key'].values == kr_sub['key'].values).all()
+assert not ko['in_cs'].any(), 'kriging outlier found inside a credible set'
+
+ss = pd.read_csv(R / 'susie_signal_pairs_summary.csv')
+assert len(ss) == 18
+for (_, _), grp in ss.groupby(['trait', 'panel']):
+    assert grp['ld'].drop_duplicates().tolist() == ld_order
+sig_all = pd.read_csv(R / 'susie_ukb_vs_1kg_signals.csv')
+cs_all = pd.read_csv(R / 'susie_ukb_vs_1kg_credible_sets.csv')
+cs_sizes = cs_all.groupby(['trait', 'panel', 'ld', 'side', 'set']).size()
+for _, sr in ss.iterrows():
+    m5 = sig_all[(sig_all.trait == sr.trait) & (sig_all.panel == sr.panel) & (sig_all.ld == sr.ld) &
+                 (sig_all.p12 == 5e-6) & (sig_all.idx1 == sr.idx1) & (sig_all.idx2 == sr.idx2)]
+    m1 = sig_all[(sig_all.trait == sr.trait) & (sig_all.panel == sr.panel) & (sig_all.ld == sr.ld) &
+                 (sig_all.p12 == 1e-6) & (sig_all.idx1 == sr.idx1) & (sig_all.idx2 == sr.idx2)]
+    assert len(m5) == 1 and len(m1) == 1
+    assert np.isclose(sr.PP_H3_p12_5e6, m5['PP.H3.abf'].iloc[0], rtol=0, atol=1e-12)
+    assert np.isclose(sr.PP_H4_p12_5e6, m5['PP.H4.abf'].iloc[0], rtol=0, atol=1e-12)
+    assert np.isclose(sr.PP_H3_p12_1e6, m1['PP.H3.abf'].iloc[0], rtol=0, atol=1e-12)
+    assert np.isclose(sr.PP_H4_p12_1e6, m1['PP.H4.abf'].iloc[0], rtol=0, atol=1e-12)
+    assert int(sr.cs1_size) == int(cs_sizes.loc[(sr.trait, sr.panel, sr.ld, sr.trait, f'L{int(sr.idx1)}')])
+    assert int(sr.cs2_size) == int(cs_sizes.loc[(sr.trait, sr.panel, sr.ld, sr.panel, f'L{int(sr.idx2)}')])
+t2_sec = ss[(ss.trait == 'T2DGGI') & (ss.idx1 == 2) & (ss.idx2 == 1)]
+assert len(t2_sec) == 6 and (t2_sec.PP_H3_p12_5e6 > 0.98).all() and (t2_sec.PP_H4_p12_5e6 < 0.001).all()
+
 # archive manifest records matching checksums
 man = pd.read_csv(R / 'ukb_reference_manifest.csv')
 assert (man.expected_md5 == man.actual_md5).all() and (man.source_size_bytes == man.downloaded_size_bytes).all()

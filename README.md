@@ -1,6 +1,6 @@
 # Kidney cancer and type 2 diabetes at 12p12.1: analysis code and derived results
 
-Code and derived results for the article "Genetic sharing between kidney cancer and type 2 diabetes at 12p12.1 in a cross-cancer analysis" (Modhukur V, Punjabi R, Ostrowska-Leśko M, Sudhakaran SL, Salumets A, Lingasamy P; submitted to Cancer Genetics).
+Code and derived results for the article "Genetic sharing between kidney cancer and type 2 diabetes at 12p12.1 in a cross-cancer analysis" (Modhukur V, Punjabi R, Ostrowska-Leśko M, Sudhakaran SL, Salumets A, Lingasamy P; prepared for submission).
 
 The study used public GWAS summary statistics for seven cancer endpoints and 19 phenotypes (PheWAS, LDSC, LAVA local genetic correlation, coloc.abf and SuSiE colocalization, TWAS and Mendelian randomization), followed by cross-cohort replication of the 12p12.1 kidney cancer lead and expression analyses in TCGA and published single-cell data.
 
