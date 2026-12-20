@@ -1,0 +1,7 @@
+cancer,intercept_multiplier,supplied_intercept,n_snps,local_h2_p_cancer,local_h2_p_T2D,eligible,rho,ci_low,ci_high,p,scan_adjusted_p,status
+"Renal",0,0,572,4.01332e-12,0.00620236,FALSE,NA,NA,NA,NA,NA,"failed univariate p < 1e-4 gate"
+"Renal",1,0.0097,572,4.01332e-12,0.00620236,FALSE,NA,NA,NA,NA,NA,"failed univariate p < 1e-4 gate"
+"Renal",2,0.0194,572,4.01332e-12,0.00620236,FALSE,NA,NA,NA,NA,NA,"failed univariate p < 1e-4 gate"
+"ccRCC",0,0,572,1.02277e-10,0.00620236,FALSE,NA,NA,NA,NA,NA,"failed univariate p < 1e-4 gate"
+"ccRCC",1,0.0062,572,1.02277e-10,0.00620236,FALSE,NA,NA,NA,NA,NA,"failed univariate p < 1e-4 gate"
+"ccRCC",2,0.0124,572,1.02277e-10,0.00620236,FALSE,NA,NA,NA,NA,NA,"failed univariate p < 1e-4 gate"

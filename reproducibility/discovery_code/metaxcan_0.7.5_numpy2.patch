@@ -1,0 +1,15 @@
+diff --git a/software/metax/metaxcan/AssociationCalculation.py b/software/metax/metaxcan/AssociationCalculation.py
+index 62e74b3..72fd6ba 100644
+--- a/software/metax/metaxcan/AssociationCalculation.py
++++ b/software/metax/metaxcan/AssociationCalculation.py
+@@ -77,7 +77,9 @@ def association(gene, context, return_snps=False):
+         i_sigma_l = numpy.sqrt(variances)
+ 
+         #da calcooleishon
+-        sigma_g_2 = float(d(d(i_weight,cov),i_weight))
++        # numpy>=2.0 no longer allows float() on non-0-d single-element arrays;
++        # .item() is the version-safe equivalent for extracting the same scalar.
++        sigma_g_2 = numpy.asarray(d(d(i_weight,cov),i_weight)).item()
+ 
+         if sigma_g_2 >0:
+             try:

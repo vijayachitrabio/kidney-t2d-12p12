@@ -1,0 +1,27 @@
+constant	value	used_in	manuscript_location
+Genome-wide significance for index variants and MR instruments	5e-8	discovery_code/extract_gwas.sh; discovery_code/clump_mr.sh	Sections 2.2 and 2.4
+Clumping r2 and window	r2 < 0.001 within 10,000 kb (1000 Genomes EUR)	discovery_code/clump_mr.sh (MR instruments; the PheWAS index variants used the same parameters)	Sections 2.2 and 2.4
+Number of phenotypes in the PheWAS denominator	19	scripts/summary_checks.py; discovery_code/selection_correction.py	Section 2.2
+Cancer types in the protocol correction	6 (7 endpoints in the sensitivity analysis)	scripts/summary_checks.py; discovery_code/selection_correction.py	Sections 2.1 and 2.2
+Complete LDSC matrix threshold	0.05/119 = 4.202e-4	discovery_code/selection_correction.py; scripts/summary_checks.py (0.05/number of LDSC tests)	Section 2.2
+LAVA univariate local heritability gate	p < 1e-4 (focal sensitivity 1e-5, 1e-4, 1e-3)	scripts/ungated_lava.R; scripts/lava_overlap_check.R; scripts/focal_lava_gates.R; discovery_code/lava_selected_blocks.R	Section 2.3
+Selection-independent scan denominator	4,990 (2,495 blocks x 2 kidney outcomes); alpha = 1.002e-5	scripts/ungated_lava.R; scripts/lava_overlap_check.R; scripts/verify_results.py	Section 2.3
+12p12.1 LAVA block	LOC 1766; GRCh37 chr12:25,990,814-26,958,056; GRCh38 chr12:25,837,880-26,805,123	scripts/focal_lava_gates.R; scripts/lava_overlap_check.R; discovery_code/clump_mr.sh	Sections 2.3 and 2.6
+Focal LAVA correction	Bonferroni over two kidney outcomes within each SNP panel and T2D release	scripts/focal_lava_gates.R	Section 2.3; Table S34
+coloc priors p1 and p2	1e-4	scripts/discovery_prior_check.R; scripts/estbb_common_panel.R; discovery_code/*coloc*.R; scripts/vhl_susie.R (coloc defaults)	Sections 2.3 and 2.7
+coloc.abf primary shared prior p12	1e-5 (discovery disease pairs)	scripts/discovery_prior_check.R; discovery_code/coloc_selected_blocks.R	Section 2.3; Table 2
+SuSiE-coloc and follow-up primary p12	5e-6	discovery_code/coloc_selected_blocks.R; discovery_code/mvp_coloc.R; discovery_code/estbb_coloc.R; scripts/estbb_common_panel.R	Sections 2.3, 2.7-2.9
+p12 sensitivity grid	1e-6, 5e-6, 1e-5, 5e-5	all colocalization scripts	Sections 2.3 and 2.7
+SuSiE follow-up gate	coloc.abf PP.H4 > 0.5	discovery_code/coloc_glyca.R	Section 2.3
+Expression evidence gate for SuSiE eQTL colocalization	minimum eQTL p < 1e-4	discovery_code/coloc_regional.R	Section 2.6
+Minimum shared variants	200 (eQTL coloc.abf); 500 (regional follow-up comparisons)	discovery_code/coloc_regional.R; discovery_code/coloc_glyca.R; discovery_code/estbb_region.py; scripts/estbb_common_panel.R	Sections 2.6 and 2.7
+Minor allele frequency filter	>= 0.01 in both studies	discovery_code/mvp_region.py; discovery_code/estbb_region.py	Sections 2.7 and 2.8
+MVP imputation quality	R2 >= 0.8	discovery_code/mvp_region.py	Section 2.8
+MR aligned allele-frequency difference limit	0.20	discovery_code/prepare_mr.py	Section 2.4
+MR correction	Bonferroni over 4 directions	discovery_code/run_mr.R	Section 2.4
+MR bootstrap replicates	10,000	discovery_code/run_mr.R	Supplementary Methods S3
+TWAS threshold	0.05/398,756 = 1.254e-7 (398,756 returned rows, missing p-values kept in the denominator)	scripts/summary_checks.py	Section 2.4
+Single-cell minimum cells per patient and compartment	50 (sensitivity 25 and 100)	single_cell/00_config.R; single_cell/02_patient_level.R	Section 2.5
+Seed: selection-independent LAVA scan and focal LAVA	20261210 + block row index, which equals the LOC ID for all 2,495 blocks (+10,000 for ccRCC)	scripts/ungated_lava.R; scripts/lava_overlap_check.R; scripts/focal_lava_gates.R	Reproduction guide
+Seed: discovery LAVA refit, regional colocalization and MR	20261205	discovery_code/lava_selected_blocks.R; discovery_code/coloc_regional.R; discovery_code/run_mr.R	Reproduction guide
+Seed: single-cell workflow	1	single_cell/00_config.R	Reproduction guide

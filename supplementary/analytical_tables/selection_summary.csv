@@ -1,0 +1,9 @@
+family,route,PheWAS_hits,PheWAS_pairs,eligible_LDSC_pairs,LAVA_pairs,local_hypotheses,archived_estimated,new_hypotheses,archived_significant,replay_significant
+within_endpoint,historical_route_LAVA,433,98,87,10,39,26,0,12,12
+within_endpoint,complete_route_LAVA,433,98,87,8,31,21,0,8,8
+protocol_six_types,historical_route_LAVA,369,94,84,10,29,20,0,11,11
+protocol_six_types,complete_route_LAVA,369,94,84,8,21,15,0,6,6
+seven_endpoints,historical_route_LAVA,366,94,84,10,28,19,0,11,11
+seven_endpoints,complete_route_LAVA,366,94,84,8,20,14,0,6,6
+global_8398,historical_route_LAVA,373,91,81,10,28,19,0,11,11
+global_8398,complete_route_LAVA,373,91,81,8,20,14,0,6,6

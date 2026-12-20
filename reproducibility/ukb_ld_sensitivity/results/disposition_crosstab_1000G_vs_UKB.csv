@@ -1,0 +1,5 @@
+1000 Genomes EUR,estimated,failed local heritability gate,negative local variance,no or too few reference SNPs
+estimated,8,108,16,0
+failed local heritability gate,1,1677,1615,1
+negative local variance,0,120,1400,2
+no or too few reference SNPs,0,0,0,42

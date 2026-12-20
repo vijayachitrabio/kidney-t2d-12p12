@@ -1,0 +1,6 @@
+T2 Renal GlycA 1267 r | [1] "Error: none of specified SNP IDs are present in reference data"
+T2 Renal GlycA 1267 u | [1] "Error: none of specified SNP IDs are present in reference data"
+T2 Renal GlycA 2314 r | [1] "Error: none of specified SNP IDs are present in reference data"
+T2 Renal GlycA 2314 u | [1] "Error: none of specified SNP IDs are present in reference data"
+T2 Renal GlycA 2308 r | [1] "Error: none of specified SNP IDs are present in reference data"
+T2 Renal GlycA 2308 u | [1] "Error: none of specified SNP IDs are present in reference data"

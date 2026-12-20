@@ -1,0 +1,4 @@
+cancer,phenotype,instrument_rsid,instrument_chr,instrument_pos,pheno_p
+Breast,GlycA,rs12653202,5,56721091,2.77479e-06
+Prostate,Albumin,rs10127983,1,153950800,2.93427e-06
+Renal,T2D,rs179784,11,2760594,7.369e-06

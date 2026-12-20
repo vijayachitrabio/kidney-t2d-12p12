@@ -1,0 +1,9 @@
+cancer_gwas,gene,tissue,zscore
+Renal_GCST90320057,BHLHE41,Liver,12.312
+ccRCC_GCST90320058,BHLHE41,Liver,11.755
+Renal_GCST90320057,SSPN,Adipose_Subcutaneous,3.249
+Renal_GCST90320057,SSPN,Adipose_Visceral_Omentum,3.214
+Renal_GCST90320057,SSPN,Artery_Tibial,3.088
+ccRCC_GCST90320058,SSPN,Adipose_Subcutaneous,2.676
+ccRCC_GCST90320058,SSPN,Artery_Tibial,2.475
+Renal_GCST90320057,ITPR2,Artery_Tibial,2.25

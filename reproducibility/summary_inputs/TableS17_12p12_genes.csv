@@ -1,0 +1,9 @@
+Dataset,Gene,Paired patients,Median malignant CPM,Median normal CPM,Pairs higher in malignant,Exact paired Wilcoxon p,Malignant detection (%),Normal detection (%)
+Li et al. 2022,BHLHE41,7,47.6,2.9,7 of 7,0.015625,16.6,0.6
+Li et al. 2022,RASSF8,7,2.7,4.3,1 of 7,0.078125,0.6,1.5
+Li et al. 2022,SSPN,7,77.9,4.3,7 of 7,0.015625,25.3,1.3
+Li et al. 2022,ITPR2,7,7.8,44.6,1 of 7,0.046875,2.5,8.2
+GSE159115,BHLHE41,4,94.9,14.4,4 of 4,0.125,46.2,6.4
+GSE159115,RASSF8,4,8.3,26.2,0 of 4,0.125,9.6,16.1
+GSE159115,SSPN,4,78.7,10.3,4 of 4,0.125,31.6,6.9
+GSE159115,ITPR2,4,7.8,55.5,0 of 4,0.125,6.7,28.7

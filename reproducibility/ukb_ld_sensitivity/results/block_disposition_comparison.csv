@@ -1,0 +1,28 @@
+reference,cancer,disposition,n
+1000 Genomes EUR,Renal,estimated,75
+1000 Genomes EUR,Renal,failed local heritability gate,1657
+1000 Genomes EUR,Renal,negative local variance: T2D dropped,231
+1000 Genomes EUR,Renal,negative local variance: both phenotypes,110
+1000 Genomes EUR,Renal,negative local variance: kidney cancer phenotype dropped,401
+1000 Genomes EUR,Renal,no block SNP IDs in reference,21
+1000 Genomes EUR,ccRCC,estimated,57
+1000 Genomes EUR,ccRCC,failed local heritability gate,1637
+1000 Genomes EUR,ccRCC,negative local variance: T2D dropped,217
+1000 Genomes EUR,ccRCC,negative local variance: both phenotypes,124
+1000 Genomes EUR,ccRCC,negative local variance: kidney cancer phenotype dropped,439
+1000 Genomes EUR,ccRCC,no block SNP IDs in reference,21
+UK Biobank v1.1,Renal,estimated,5
+UK Biobank v1.1,Renal,failed local heritability gate,979
+UK Biobank v1.1,Renal,fewer than three shared SNPs,1
+UK Biobank v1.1,Renal,negative local variance: T2D dropped,475
+UK Biobank v1.1,Renal,negative local variance: both phenotypes,351
+UK Biobank v1.1,Renal,negative local variance: kidney cancer phenotype dropped,662
+UK Biobank v1.1,Renal,no block SNP IDs in reference,21
+UK Biobank v1.1,Renal,too few SNPs or PCs after processing,1
+UK Biobank v1.1,ccRCC,estimated,4
+UK Biobank v1.1,ccRCC,failed local heritability gate,926
+UK Biobank v1.1,ccRCC,negative local variance: T2D dropped,442
+UK Biobank v1.1,ccRCC,negative local variance: both phenotypes,383
+UK Biobank v1.1,ccRCC,negative local variance: kidney cancer phenotype dropped,718
+UK Biobank v1.1,ccRCC,no block SNP IDs in reference,21
+UK Biobank v1.1,ccRCC,too few SNPs or PCs after processing,1

@@ -1,0 +1,8 @@
+Package	Version	Runtime	Source
+LAVA	0.1.5	R 4.5.2	LAVA project repository
+coloc	5.2.3	R 4.5.2	CRAN
+susieR	0.14.2	R 4.5.2	CRAN
+data.table	1.18.4	R 4.5.2	CRAN
+edgeR	4.8.2	R 4.5.2	Bioconductor
+jsonlite	2.0.0	R 4.5.2	CRAN
+TwoSampleMR	0.7.4	R 4.5.2	MRC IEU package repository

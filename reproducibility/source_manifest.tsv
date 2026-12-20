@@ -1,0 +1,29 @@
+Source	File name	Bytes	SHA256	Acquisition
+Focal discovery archive	Cancer_Genetics_Cross_Ancestry_Full_Package.zip	34275651	807a1e06c6de5ff3123df6f50d0a2261ff69d92caba29e04cd18bb2140a7aab2	Archived analysis package
+Earlier discovery reproducibility code	BHLHE41-Cancer-Genetics-v0.1.0-cg.5.zip	145802	d39d2de5a97e827e2898d34ef8aa3b108dc11f47c2f37f815fa5e314f4f0d7ab	Archived discovery code release
+Discovery kidney cancer GWAS	GCST90320057.tsv.gz	527287388	065ae8a8eaab68da7356a23890ea6be5fdee8e6da6174c801ba808980b8e459f	https://www.ebi.ac.uk/gwas/studies/GCST90320057
+Discovery BMI GWAS	BMI_Pulit2019_giant_ukbb_combined.txt.gz	640616479	e11d99e9da0ba3ceea77811e2b87e205db5b6fe98da0c13896d37a7005aa6a7e	https://zenodo.org/records/1251813
+Purdue discovery ccRCC	GCST90320058.tsv.gz	524162821	05c9c9085f0cd084d0dd7ffb82006f7329b25ac858b30250babc9fe4f17428c8	https://www.ebi.ac.uk/gwas/studies/GCST90320058
+DIAMANTE European T2D	DIAMANTE-EUR.sumstats.zip	191252147	bbab85487a63ff03ec5505fcc926f6dd7fdc1fa1d0e680010efeb02eb37e725a	https://diagram-consortium.org/downloads.html
+Chinese RCC	GCST90451675.tsv	447417462	d82e28375538254b4b794e5e13e618b819076b688a0c4d8a861a5cd4381fd66b	https://www.ebi.ac.uk/gwas/studies/GCST90451675
+Japanese T2D	hum0014.v13.T2DMmeta.v1.zip	233144799	5e1e43a72aba239ee3a70a62e01beac100bd988d4bf0402a0a40c6dadabf1124	https://humandbs.dbcls.jp/en/hum0014-v13
+Estonian portal E11	E11_general.json	649671	774885428de888156187a3edaa4074a7be5df825948c56f97616f6822032925e	https://pheweb.gi.ut.ee/pheno/E11_general
+IGSR 1000 Genomes Phase 3 chr12 regional VCF	IGSR_chr12_25990814_26958056.vcf.gz	4876666	6c802ca4cbf2f01c17ca0b31c6e3810428b76ed7ffd88491c546637d2b4026e1	https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/
+LAVA overlap proxy matrix	lava_sample_overlap.tsv	493	dab9f4a580c812e5f5028f0855a5b3e1e1e505afbd5e336d437cd1f39d414305	Discovery LDSC intercept matrix
+MVP signed LD	mvp_eur_ld.tsv	119307824	472fdd88f08934e827326737766c4b90a48f5edcb0ee1f2fc3f9836f3c7a9d9e	Project derived IGSR European LD
+MVP Estonian signed LD	mvp_estbb_ld.tsv	105201876	fc553fc8ba0f9c6704ebad33473d5b5a6b5f7be0974b10fc9a37512c37121ba7	Project derived IGSR European LD
+Renal archived HapMap3-munged input	Renal.sumstats.gz	8861974	ef22b1cec5f22bf79a33577b290c133cf6f6041ccaa2342828259e933459db9d	Original discovery LDSC archive
+ccRCC archived HapMap3-munged input	ccRCC.sumstats.gz	8829296	abb24232f48fa498754b59b03b9409ddb196930c7ffd20860b735dadfddc36c6	Original discovery LDSC archive
+T2D archived HapMap3-munged input	T2D.sumstats.gz	8981462	66bfc9f972d364347419b19b2f06a2a557b6bdbaa47d32a1da34f7849589625a	Original discovery LDSC archive
+Bundled aggregate input	S18_phewas_protocol_all.csv	1240259	c4c81186342ea707a8035201401e0d4376ec995837c034ab48a0c1c644203c4d	Project analysis output
+Bundled aggregate input	TableS3_full.csv	11566	527631bf9ed1c350ce24365d769d12c2df8d044c08f1c0bab46f00fd17a3e343	Project analysis output
+Bundled aggregate input	S20_lava_original_vs_corrected.csv	10127	06ea239c0f0f37574902a90fd0e30b007f332ca111567908f916b776064e5874	Project analysis output
+Bundled aggregate input	lava_replay.csv	4362	02c8912defc2621f475e9c0531509750e4dd182b66d57fbed7941397ea77e1f3	Project analysis output
+Bundled aggregate input	lava_blocks.tsv	63426	462e81bce9ca85c9f11c0feb4d1bda24dd2c0fe095bfcc83fd32f77dff9a0882	Project analysis output
+Bundled aggregate input	screen_ref.tsv	10931	f57f1ab94fdfa0ba58c94e5a40cf7667ce0065bd8355e27d88779727d93ae3c1	Project analysis output
+Bundled aggregate input	TableS17_12p12_genes.csv	590	e8cfb1a47a8c1ac454e779be817780c529f7e0bc0f1cc1807b86bdf205743ac2	Project analysis output
+Bundled aggregate input	TableS5b_complete_TWAS_results.csv.gz	22303485	8cdbc318859b54defc1f77f40a38b03889b1b3de695c3f1ceb5062da8bedf811	Project analysis output
+Updated European T2D GWAS (T2D-GGI)	T2DGGI_EUR.zip	382802609	f147d7db66ded4c993661bbc5f1b5ec46d1865304e8785706e798bc465c05a52	European summary-statistics archive of the T2D-GGI multi-ancestry GWAS (Suzuki et al., Nature 2024, reference 48); source URL and download date were not recorded at acquisition; provenance record only (file not shipped; not checked by verify_inputs.py)
+Updated European T2D GWAS (T2D-GGI)	T2DGGI.hm3.sumstats.gz	10731587	53b32a5fb838b4efb3ae96ec7234576249c8c52bb3ad0775b6204aa5fbd3151e	LDSC-format HapMap3 summary statistics derived from T2DGGI_EUR.zip; provenance record only (file not shipped; not checked by verify_inputs.py)
+Updated European T2D GWAS (T2D-GGI)	T2DGGI.grch38.tsv	508043	61c901116145da780d51a150632c8f0515ece6f6975a1d75ee29d0b77047b804	GRCh38 regional extract derived from T2DGGI_EUR.zip; provenance record only (file not shipped; not checked by verify_inputs.py)
+TCGA paired GDC manifest	paired_GDC_manifest.tsv	30523	3672239a8b4424211cf43078c4ba8b20cac65941a2aee3dc6c0881746f3773be	Bundled in this package; 208 GDC file UUIDs with MD5 checksums

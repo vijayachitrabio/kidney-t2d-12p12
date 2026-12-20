@@ -1,0 +1,217 @@
+cancer,phenotype,LOC,instrument_rsid,p,rho,issue,replay_p,replay_rho,archived_hypothesis,family,route,LAVA_alpha,archived_pass,nominal_replay_pass
+Prostate,BMI,158,rs823121,0.739581,-0.0600858,,0.738857,-0.0600858,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,BMI,432,rs6442146,2.29036e-05,0.557523,,1.99156e-05,0.557523,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,CRP,1207,rs3807306,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,CRP,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,GlycA,1207,rs3807306,0.00140975,-0.667919,,0.00138589,-0.667919,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,GlycA,1267,rs4871844,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,GlycA,2308,rs12971884,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,GlycA,2314,rs11085214,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,Neutrophil,777,rs7734992,2.65119e-10,0.537111,,6.31926e-10,0.537111,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,Neutrophil,972,rs762624,5.66688e-05,-0.610129,,5.6741e-05,-0.610129,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,Neutrophil,1716,rs117706999,0.000221102,0.57757,,0.000213195,0.57757,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,Neutrophil,2429,rs6423444,0.000176121,0.471524,,0.000173393,0.471524,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,T2D,1613,rs179784,0.00362679,-0.225147,,0.00358494,-0.225147,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,WBC,1073,rs4869977,0.000475657,0.477794,,0.000470711,0.477794,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,WBC,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+Renal,WBC,2308,rs12971884,0.561881,-0.0954071,,0.562034,-0.0954071,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,BMI,432,rs6442146,0.00433636,0.344026,,0.00455441,0.344026,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,CRP,1207,rs3807306,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,T2D,1613,rs179785,0.0358548,-0.170754,,0.0358849,-0.170754,True,within_endpoint,historical_route_LAVA,0.001282051282051282,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,within_endpoint,historical_route_LAVA,0.001282051282051282,True,True
+Prostate,BMI,158,rs823121,0.739581,-0.0600858,,0.738857,-0.0600858,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,BMI,432,rs6442146,2.29036e-05,0.557523,,1.99156e-05,0.557523,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,CRP,1207,rs3807306,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,CRP,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,T2D,1613,rs179784,0.00362679,-0.225147,,0.00358494,-0.225147,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Renal,WBC,1073,rs4869977,0.000475657,0.477794,,0.000470711,0.477794,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,WBC,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+Renal,WBC,2308,rs12971884,0.561881,-0.0954071,,0.562034,-0.0954071,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,BMI,432,rs6442146,0.00433636,0.344026,,0.00455441,0.344026,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,CRP,1207,rs3807306,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,T2D,1613,rs179785,0.0358548,-0.170754,,0.0358849,-0.170754,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,within_endpoint,complete_route_LAVA,0.0016129032258064516,True,True
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,GlycA,1207,rs3807306,0.00140975,-0.667919,,0.00138589,-0.667919,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,GlycA,1267,rs4871844,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,GlycA,2308,rs12971884,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,GlycA,2314,rs11085214,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,Neutrophil,777,rs7734992,2.65119e-10,0.537111,,6.31926e-10,0.537111,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,Neutrophil,972,rs762624,5.66688e-05,-0.610129,,5.6741e-05,-0.610129,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,Neutrophil,1716,rs117706999,0.000221102,0.57757,,0.000213195,0.57757,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,Neutrophil,2429,rs6423444,0.000176121,0.471524,,0.000173393,0.471524,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,T2D,1613,rs179784,0.00362679,-0.225147,,0.00358494,-0.225147,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,protocol_six_types,historical_route_LAVA,0.001724137931034483,True,True
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,T2D,1613,rs179784,0.00362679,-0.225147,,0.00358494,-0.225147,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,protocol_six_types,complete_route_LAVA,0.002380952380952381,True,True
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,GlycA,1207,rs3807306,0.00140975,-0.667919,,0.00138589,-0.667919,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,GlycA,1267,rs4871844,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,GlycA,2308,rs12971884,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,GlycA,2314,rs11085214,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,Neutrophil,777,rs7734992,2.65119e-10,0.537111,,6.31926e-10,0.537111,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,Neutrophil,972,rs762624,5.66688e-05,-0.610129,,5.6741e-05,-0.610129,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,Neutrophil,1716,rs117706999,0.000221102,0.57757,,0.000213195,0.57757,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,Neutrophil,2429,rs6423444,0.000176121,0.471524,,0.000173393,0.471524,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,seven_endpoints,historical_route_LAVA,0.0017857142857142859,True,True
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,seven_endpoints,complete_route_LAVA,0.0025,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,seven_endpoints,complete_route_LAVA,0.0025,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,seven_endpoints,complete_route_LAVA,0.0025,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,seven_endpoints,complete_route_LAVA,0.0025,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,seven_endpoints,complete_route_LAVA,0.0025,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,seven_endpoints,complete_route_LAVA,0.0025,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,seven_endpoints,complete_route_LAVA,0.0025,True,True
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,GlycA,1207,rs3807306,0.00140975,-0.667919,,0.00138589,-0.667919,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,GlycA,1267,rs4871844,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,GlycA,2308,rs12971884,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,GlycA,2314,rs11085214,,,"process.locus() returned NULL without raising an R error -- LAVA printed its own diagnostic to stdout for this locus (see run log around this LOC/pair; almost always ""none of specified SNP IDs are present in reference data"", i.e. this block had zero SNPs surviving the intersection of this pair's two datasets with the 1000G reference)",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,Neutrophil,777,rs7734992,2.65119e-10,0.537111,,6.31926e-10,0.537111,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,Neutrophil,972,rs762624,5.66688e-05,-0.610129,,5.6741e-05,-0.610129,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,Neutrophil,1716,rs117706999,0.000221102,0.57757,,0.000213195,0.57757,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,Neutrophil,2429,rs6423444,0.000176121,0.471524,,0.000173393,0.471524,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,historical_route_LAVA,0.0017857142857142859,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,global_8398,historical_route_LAVA,0.0017857142857142859,True,True
+Prostate,BMI,888,rs10793821,0.271034,-0.117548,,0.27145,-0.117548,True,global_8398,complete_route_LAVA,0.0025,False,False
+Prostate,BMI,1599,rs4962419,0.00880036,0.374856,,0.00892696,0.374856,True,global_8398,complete_route_LAVA,0.0025,False,False
+Prostate,BMI,1612,rs10840603,4.82159e-09,0.728666,,4.87073e-09,0.728666,True,global_8398,complete_route_LAVA,0.0025,True,True
+Prostate,BMI,1821,rs35644221,0.0963646,0.23209,,0.0971112,0.23209,True,global_8398,complete_route_LAVA,0.0025,False,False
+Prostate,BMI,2070,rs80326387,0.0248482,-0.331905,,0.0243164,-0.331905,True,global_8398,complete_route_LAVA,0.0025,False,False
+Renal,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,complete_route_LAVA,0.0025,False,False
+Renal,BMI,2181,rs78378222,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,complete_route_LAVA,0.0025,False,False
+Renal,CRP,113,rs1052067,0.36685,-0.0948675,,0.363642,-0.0948675,True,global_8398,complete_route_LAVA,0.0025,False,False
+Renal,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,complete_route_LAVA,0.0025,False,False
+Renal,T2D,248,rs4952673,0.0249758,0.282255,,0.0244585,0.282255,True,global_8398,complete_route_LAVA,0.0025,False,False
+Renal,T2D,1766,rs11534749,4.88864e-06,0.756602,,5.55771e-06,0.756602,True,global_8398,complete_route_LAVA,0.0025,True,True
+Renal,WBC,777,rs7734992,1.04638e-08,0.509553,,1.23575e-08,0.509553,True,global_8398,complete_route_LAVA,0.0025,True,True
+Renal,WBC,972,rs762624,0.000938663,-0.490601,,0.000902268,-0.490601,True,global_8398,complete_route_LAVA,0.0025,True,True
+Renal,WBC,1716,rs117706999,1.11928e-05,0.630517,,1.10987e-05,0.630517,True,global_8398,complete_route_LAVA,0.0025,True,True
+Renal,WBC,2132,rs2058815,0.00269505,0.400906,,0.00266617,0.400906,True,global_8398,complete_route_LAVA,0.0025,False,False
+ccRCC,BMI,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,complete_route_LAVA,0.0025,False,False
+ccRCC,CRP,113,rs2736609,0.293652,-0.0990524,,0.289973,-0.0990524,True,global_8398,complete_route_LAVA,0.0025,False,False
+ccRCC,CRP,1510,rs1243188,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,complete_route_LAVA,0.0025,False,False
+ccRCC,T2D,248,rs4952673,,,"univariate significance threshold not met for one or both traits, or bivariate model failed QC (e.g. negative variance) -- normal LAVA behavior at underpowered loci",,,True,global_8398,complete_route_LAVA,0.0025,False,False
+ccRCC,T2D,1766,rs11534749,1.39754e-05,0.743064,,1.40225e-05,0.743064,True,global_8398,complete_route_LAVA,0.0025,True,True

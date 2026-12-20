@@ -1,0 +1,3 @@
+symbol,ABC_score,variant,GRCh38_position,publication,pdf_page,meaning,gene_overlaps_analysis_window
+INTS13,0.024,rs12814794,26287765,Dai et al. 2026 Supplementary Table 4,24,predicted enhancer-promoter link,False
+FGFR1OP2,0.024,rs12814794,26287765,Dai et al. 2026 Supplementary Table 4,24,predicted enhancer-promoter link,False

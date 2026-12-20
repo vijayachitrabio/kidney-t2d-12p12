@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this archive."
+title: "Kidney cancer and type 2 diabetes at 12p12.1: analysis code and derived results"
+version: 1.1.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Modhukur
+    given-names: Vijayachitra
+    affiliation: "University of Tartu"
+keywords:
+  - genetic correlation
+  - kidney cancer
+  - type 2 diabetes
+  - colocalization
+  - 12p12.1
