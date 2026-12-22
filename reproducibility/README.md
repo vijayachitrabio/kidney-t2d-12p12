@@ -145,3 +145,5 @@ The refit scripts read the following files, which are not included in this repos
 | `discovery_code/ldsc_updated.sh` | European T2D-GGI archive, HapMap3 SNP map and LDSC European LD scores | T2D-GGI (Suzuki et al. 2024); LDSC resources |
 
 The [source manifest](source_manifest.tsv) lists selected input hashes and acquisition routes. The [analytical tables](../supplementary/analytical_tables/) supply all reported model results.
+
+The [exploratory 12p12.1 follow-up](followup_12p12/README.md) documents the scripts and inputs for Table S38.

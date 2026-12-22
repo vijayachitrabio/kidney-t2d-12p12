@@ -1,0 +1,19 @@
+trait_1,trait_2,panel,max_effects,abf_variants,susie_variants,min_p_1,min_p_2,regional_gate,converged_1,converged_2,credible_sets_1,credible_sets_2,primary_set_size_1,primary_set_size_2,primary_set_overlap
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,5,2738,2690,1.64e-10,5.73839e-10,pass,TRUE,TRUE,1,1,18,24,16
+Discovery kidney cancer,WHR,All shared variants,5,4091,3996,4.19759e-37,2.996e-43,pass,TRUE,TRUE,1,1,14,4,4
+Discovery kidney cancer,WHRadjBMI,All shared variants,5,4091,3998,4.19759e-37,1.049e-69,pass,TRUE,TRUE,1,2,14,2,2
+Discovery kidney cancer,BMI,All shared variants,5,4091,3997,4.19759e-37,0.0001013,fail,TRUE,TRUE,1,0,14,0,0
+Discovery ccRCC,WHR,All shared variants,5,4071,3976,1.4345e-33,2.996e-43,pass,TRUE,TRUE,1,1,15,4,4
+Discovery ccRCC,WHRadjBMI,All shared variants,5,4071,3978,1.4345e-33,1.049e-69,pass,TRUE,TRUE,1,2,15,2,2
+Discovery ccRCC,BMI,All shared variants,5,4071,3977,1.4345e-33,0.0001013,fail,TRUE,TRUE,1,0,15,0,0
+Discovery T2D (DIAMANTE),WHR,All shared variants,5,4204,4022,2.52e-10,2.996e-43,pass,TRUE,TRUE,1,1,19,5,5
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,5,4204,4024,2.52e-10,1.049e-69,pass,TRUE,TRUE,1,2,19,2,2
+Discovery T2D (DIAMANTE),BMI,All shared variants,5,4204,4024,2.52e-10,0.0001013,fail,TRUE,TRUE,1,0,19,0,0
+MVP kidney malignancy,WHR,All shared variants,5,2676,2642,1.64e-10,2.996e-43,pass,TRUE,TRUE,1,1,17,4,4
+MVP kidney malignancy,WHRadjBMI,All shared variants,5,2676,2642,1.64e-10,1.049e-69,pass,TRUE,TRUE,1,2,17,2,2
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,5,4246,4098,5.73839e-10,4.19759e-37,pass,TRUE,TRUE,1,1,24,13,13
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,5,4225,4078,5.73839e-10,1.4345e-33,pass,TRUE,TRUE,1,1,24,15,15
+FinnGen R13 T2D,WHR,All shared variants,5,4792,4363,5.73839e-10,2.996e-43,pass,TRUE,TRUE,1,1,24,4,4
+MVP kidney malignancy,FinnGen R13 T2D,MAF>=1% in both and MVP imputation R2>=0.8,5,2652,2605,1.64e-10,5.73839e-10,pass,TRUE,TRUE,1,1,18,24,16
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,1,2738,2690,1.64e-10,5.73839e-10,pass,TRUE,TRUE,1,1,18,24,16
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,10,2738,2690,1.64e-10,5.73839e-10,pass,TRUE,TRUE,1,1,18,24,16

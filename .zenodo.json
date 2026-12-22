@@ -1,8 +1,8 @@
 {
   "title": "Kidney cancer and type 2 diabetes at 12p12.1: analysis code and derived results",
   "upload_type": "software",
-  "version": "1.2.0",
-  "description": "Code and derived results for the article \"Genetic sharing between kidney cancer and type 2 diabetes at 12p12.1 in a cross-cancer analysis\" (submitted to Cancer Genetics): PheWAS selection replay, LDSC, LAVA local genetic correlation with 1000 Genomes and UK Biobank LD references, coloc.abf and SuSiE colocalization, TWAS, Mendelian randomization, cross-cohort replication and TCGA/single-cell expression analyses, with verification scripts. No individual-level data or redistributed GWAS summary statistics are included.",
+  "version": "1.3.0",
+  "description": "Code and derived results for the article \"Genetic sharing between kidney cancer and type 2 diabetes at 12p12.1 in a cross-cancer analysis\" (prepared for submission): PheWAS selection replay, LDSC, LAVA local genetic correlation with 1000 Genomes and UK Biobank LD references, coloc.abf and SuSiE colocalization, TWAS, Mendelian randomization, cross-cohort replication, exploratory FinnGen R13 T2D and body fat distribution (WHR, WHRadjBMI, BMI) colocalization, and TCGA/single-cell expression analyses, with verification scripts. No individual-level data or redistributed GWAS summary statistics are included.",
   "creators": [
     {
       "name": "Modhukur, Vijayachitra",

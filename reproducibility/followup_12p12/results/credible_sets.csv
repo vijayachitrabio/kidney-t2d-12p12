@@ -1,0 +1,367 @@
+trait_1,trait_2,panel,trait,credible_set,rsid,variant,pip
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs12814794,26287765:A:G,0.111676027004648
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs4963975,26290097:A:G,0.0916174484969105
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs11048447,26291164:G:T,0.0743138281034937
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs12829457,26296546:C:G,0.021034198139152
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs718314,26300350:A:G,0.0468959439926224
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs10842703,26303255:A:T,0.0452318406672468
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs1872992,26304257:A:G,0.0461475779487912
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs1398676,26306487:C:T,0.0461475779487912
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs12227542,26309401:C:T,0.0461475779487912
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs10842704,26310049:G:T,0.00825309133751972
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs11048456,26310149:C:T,0.0617302770757212
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs11048457,26310241:A:G,0.0617302770757212
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs11534749,26312579:G:T,0.0579795751961426
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs11048458,26312652:C:T,0.0410277894769779
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs4963661,26314763:C:T,0.0579795751961426
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs1027087,26317917:A:T,0.0405702590314361
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs7132434,26319629:A:G,0.0579795751961414
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,MVP kidney malignancy,1,rs10842708,26321934:A:G,0.0579795751961414
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs12814794,26287765:A:G,0.0337724263417943
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs4963975,26290097:A:G,0.0399365978221962
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs718314,26300350:A:G,0.0427126499354503
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs10842703,26303255:A:T,0.0397210272375845
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs1872992,26304257:A:G,0.0407815264830651
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs2129869,26304717:A:T,0.0434312403009499
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs1398676,26306487:C:T,0.0413755761296679
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs11048454,26307112:A:C,0.0347017299872748
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs10743579,26308212:A:C,0.0347581051144315
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs12227542,26309401:C:T,0.0428436342044793
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs10842704,26310049:G:T,0.036580421616227
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs11048456,26310149:C:T,0.0432710542726886
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs11048457,26310241:A:G,0.0432710542726886
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs11534749,26312579:G:T,0.0432918263327453
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs11048458,26312652:C:T,0.0422165631675012
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs4963661,26314763:C:T,0.043304294519678
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs4963979,26316031:G:T,0.0365827402773079
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs10842705,26316083:A:G,0.0431823184540845
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs1027087,26317917:A:T,0.0433623159558469
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs10842707,26318431:C:T,0.0439956741876731
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs7132434,26319629:A:G,0.0421095123513365
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs2137564,26320417:A:G,0.0409939228838698
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs2175723,26320742:A:G,0.0365252255238898
+MVP kidney malignancy,FinnGen R13 T2D,All shared variants,FinnGen R13 T2D,1,rs10842708,26321934:A:G,0.0415730750552346
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs4963975,26290097:A:G,0.0345184455716681
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs718314,26300350:A:G,0.0454004465419454
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs10842703,26303255:A:T,0.0515985073128994
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs1872992,26304257:A:G,0.0607418264300501
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs1398676,26306487:C:T,0.042308872376154
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs12227542,26309401:C:T,0.0395750387921284
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs11048456,26310149:C:T,0.0968862723918753
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs11048457,26310241:A:G,0.0461940841083759
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs11534749,26312579:G:T,0.192372019873226
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs11048458,26312652:C:T,0.0289763431367157
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs4963661,26314763:C:T,0.120285654855034
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs1027087,26317917:A:T,0.0426504705634859
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs7132434,26319629:A:G,0.0653601673287002
+Discovery kidney cancer,WHR,All shared variants,Discovery kidney cancer,1,rs10842708,26321934:A:G,0.106400604975127
+Discovery kidney cancer,WHR,All shared variants,WHR,1,rs718314,26300350:A:G,0.0323254384068222
+Discovery kidney cancer,WHR,All shared variants,WHR,1,rs11048456,26310149:C:T,0.306871025777692
+Discovery kidney cancer,WHR,All shared variants,WHR,1,rs7132434,26319629:A:G,0.306871025777692
+Discovery kidney cancer,WHR,All shared variants,WHR,1,rs10842708,26321934:A:G,0.306871025777692
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs4963975,26290097:A:G,0.0345213618091325
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs718314,26300350:A:G,0.0454011242356346
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs10842703,26303255:A:T,0.0515992371146666
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs1872992,26304257:A:G,0.0607426213283722
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs1398676,26306487:C:T,0.0423095213469621
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs12227542,26309401:C:T,0.039575660703933
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs11048456,26310149:C:T,0.0968847009287586
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs11048457,26310241:A:G,0.0461935806931105
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs11534749,26312579:G:T,0.192367838184729
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs11048458,26312652:C:T,0.0289770830342863
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs4963661,26314763:C:T,0.120283499494028
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs1027087,26317917:A:T,0.0426511228034626
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs7132434,26319629:A:G,0.0653592997629572
+Discovery kidney cancer,WHRadjBMI,All shared variants,Discovery kidney cancer,1,rs10842708,26321934:A:G,0.10639880152811
+Discovery kidney cancer,WHRadjBMI,All shared variants,WHRadjBMI,1,rs11048456,26310149:C:T,0.500063260606728
+Discovery kidney cancer,WHRadjBMI,All shared variants,WHRadjBMI,1,rs10842708,26321934:A:G,0.500063260606728
+Discovery kidney cancer,WHRadjBMI,All shared variants,WHRadjBMI,2,rs9668810,26273487:C:T,0.400758546019925
+Discovery kidney cancer,WHRadjBMI,All shared variants,WHRadjBMI,2,rs9300169,26273738:A:G,0.400758546019922
+Discovery kidney cancer,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7959150,26275130:A:G,0.101178062283687
+Discovery kidney cancer,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7974900,26275744:C:T,0.051952021624637
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs4963975,26290097:A:G,0.0345192986090211
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs718314,26300350:A:G,0.0454001478414539
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs10842703,26303255:A:T,0.0515981474867967
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs1872992,26304257:A:G,0.0607413711078609
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs1398676,26306487:C:T,0.0423086029297405
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs12227542,26309401:C:T,0.0395747944641784
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs11048456,26310149:C:T,0.0968861884021246
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs11048457,26310241:A:G,0.0461941532242692
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs11534749,26312579:G:T,0.192371384990593
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs11048458,26312652:C:T,0.0289769622457424
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs4963661,26314763:C:T,0.120285460323744
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs1027087,26317917:A:T,0.0426501979278678
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs7132434,26319629:A:G,0.0653601959553827
+Discovery kidney cancer,BMI,All shared variants,Discovery kidney cancer,1,rs10842708,26321934:A:G,0.106400478421595
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs12814794,26287765:A:G,0.0352121437344417
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs4963975,26290097:A:G,0.0270896873882257
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs718314,26300350:A:G,0.0326510318322836
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs10842703,26303255:A:T,0.0369069338564476
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs1872992,26304257:A:G,0.0471212084300579
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs1398676,26306487:C:T,0.0306704387948873
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs12227542,26309401:C:T,0.0253479326694142
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs11048456,26310149:C:T,0.106991029845339
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs11048457,26310241:A:G,0.0421270627249343
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs11534749,26312579:G:T,0.216987874472132
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs11048458,26312652:C:T,0.0264070393962611
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs4963661,26314763:C:T,0.113286620355687
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs1027087,26317917:A:T,0.0493427310713335
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs7132434,26319629:A:G,0.0658213822714087
+Discovery ccRCC,WHR,All shared variants,Discovery ccRCC,1,rs10842708,26321934:A:G,0.116202705893965
+Discovery ccRCC,WHR,All shared variants,WHR,1,rs718314,26300350:A:G,0.032470454981236
+Discovery ccRCC,WHR,All shared variants,WHR,1,rs11048456,26310149:C:T,0.306746340644363
+Discovery ccRCC,WHR,All shared variants,WHR,1,rs7132434,26319629:A:G,0.306746340644363
+Discovery ccRCC,WHR,All shared variants,WHR,1,rs10842708,26321934:A:G,0.306746340644363
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs12814794,26287765:A:G,0.0352133447058993
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs4963975,26290097:A:G,0.0270910033514392
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs718314,26300350:A:G,0.0326516076104072
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs10842703,26303255:A:T,0.036907549486675
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs1872992,26304257:A:G,0.0471218996276833
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs1398676,26306487:C:T,0.0306709940741091
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs12227542,26309401:C:T,0.0253484258779134
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs11048456,26310149:C:T,0.106989826486687
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs11048457,26310241:A:G,0.0421269536814967
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs11534749,26312579:G:T,0.216983908649622
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs11048458,26312652:C:T,0.0264077390860009
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs4963661,26314763:C:T,0.113285282853457
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs1027087,26317917:A:T,0.0493434354394577
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs7132434,26319629:A:G,0.0658209476119746
+Discovery ccRCC,WHRadjBMI,All shared variants,Discovery ccRCC,1,rs10842708,26321934:A:G,0.116201305008119
+Discovery ccRCC,WHRadjBMI,All shared variants,WHRadjBMI,1,rs11048456,26310149:C:T,0.500064235160122
+Discovery ccRCC,WHRadjBMI,All shared variants,WHRadjBMI,1,rs10842708,26321934:A:G,0.500064235160122
+Discovery ccRCC,WHRadjBMI,All shared variants,WHRadjBMI,2,rs9668810,26273487:C:T,0.400401048976938
+Discovery ccRCC,WHRadjBMI,All shared variants,WHRadjBMI,2,rs9300169,26273738:A:G,0.400401048976935
+Discovery ccRCC,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7959150,26275130:A:G,0.101149092484443
+Discovery ccRCC,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7974900,26275744:C:T,0.0519530961562015
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs12814794,26287765:A:G,0.0352128885441309
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs4963975,26290097:A:G,0.0270897319335166
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs718314,26300350:A:G,0.0326508047429792
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs10842703,26303255:A:T,0.0369066581839264
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs1872992,26304257:A:G,0.0471208070203316
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs1398676,26306487:C:T,0.0306702334266414
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs12227542,26309401:C:T,0.025347782496202
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs11048456,26310149:C:T,0.106991088207104
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs11048457,26310241:A:G,0.0421272528477955
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs11534749,26312579:G:T,0.216987309101739
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs11048458,26312652:C:T,0.026407564770392
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs4963661,26314763:C:T,0.113286653598316
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs1027087,26317917:A:T,0.049342300829044
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs7132434,26319629:A:G,0.0658215569876307
+Discovery ccRCC,BMI,All shared variants,Discovery ccRCC,1,rs10842708,26321934:A:G,0.116202726950139
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs718314,26300350:A:G,0.0644485013290997
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs10842703,26303255:A:T,0.0719050342494649
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs1872992,26304257:A:G,0.078168303398921
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs1398676,26306487:C:T,0.066158886116397
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs10743579,26308212:A:C,0.0272344023717506
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs12227542,26309401:C:T,0.0608862018986834
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs10842704,26310049:G:T,0.023256661511349
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs11048456,26310149:C:T,0.0634483841207602
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs11048457,26310241:A:G,0.0634483841207602
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs11534749,26312579:G:T,0.0583987153045584
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs11048458,26312652:C:T,0.0635888287712673
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs4963661,26314763:C:T,0.0634483841207602
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs4963979,26316031:G:T,0.0251633525483548
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs1463679,26317236:G:T,0.0406137372569542
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs1027087,26317917:A:T,0.0608862018986834
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs7132434,26319629:A:G,0.0618806926447956
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs2137564,26320417:A:G,0.023256661511349
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs2175723,26320742:A:G,0.0272344023717506
+Discovery T2D (DIAMANTE),WHR,All shared variants,Discovery T2D (DIAMANTE),1,rs10842708,26321934:A:G,0.0351002280230867
+Discovery T2D (DIAMANTE),WHR,All shared variants,WHR,1,rs718314,26300350:A:G,0.0347048449373009
+Discovery T2D (DIAMANTE),WHR,All shared variants,WHR,1,rs10842703,26303255:A:T,0.0347048449373009
+Discovery T2D (DIAMANTE),WHR,All shared variants,WHR,1,rs11048456,26310149:C:T,0.304873139264747
+Discovery T2D (DIAMANTE),WHR,All shared variants,WHR,1,rs7132434,26319629:A:G,0.304873139264747
+Discovery T2D (DIAMANTE),WHR,All shared variants,WHR,1,rs10842708,26321934:A:G,0.304873139264747
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs718314,26300350:A:G,0.0644490404809065
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10842703,26303255:A:T,0.0719057130998494
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1872992,26304257:A:G,0.0781691044523999
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1398676,26306487:C:T,0.0661594567231174
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10743579,26308212:A:C,0.0272335686663892
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs12227542,26309401:C:T,0.0608866767304261
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10842704,26310049:G:T,0.023255908388699
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11048456,26310149:C:T,0.0634482887055947
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11048457,26310241:A:G,0.0634482887055947
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11534749,26312579:G:T,0.0583985805486991
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11048458,26312652:C:T,0.0635898160281848
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs4963661,26314763:C:T,0.0634482887055947
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs4963979,26316031:G:T,0.0251625602080371
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1463679,26317236:G:T,0.0406126616048643
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1027087,26317917:A:T,0.0608866767304261
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs7132434,26319629:A:G,0.061880584665824
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs2137564,26320417:A:G,0.023255908388699
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs2175723,26320742:A:G,0.0272335686663892
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10842708,26321934:A:G,0.0350999623935743
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,WHRadjBMI,1,rs11048456,26310149:C:T,0.500049189741056
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,WHRadjBMI,1,rs10842708,26321934:A:G,0.500049189741056
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,WHRadjBMI,2,rs9668810,26273487:C:T,0.39957370650921
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,WHRadjBMI,2,rs9300169,26273738:A:G,0.39957370650921
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,WHRadjBMI,2,rs7959150,26275130:A:G,0.101620554276552
+Discovery T2D (DIAMANTE),WHRadjBMI,All shared variants,WHRadjBMI,2,rs7974900,26275744:C:T,0.0524691792982654
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs718314,26300350:A:G,0.0644490404809065
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10842703,26303255:A:T,0.0719057130998494
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1872992,26304257:A:G,0.0781691044523999
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1398676,26306487:C:T,0.0661594567231174
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10743579,26308212:A:C,0.0272335686663892
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs12227542,26309401:C:T,0.0608866767304261
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10842704,26310049:G:T,0.023255908388699
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11048456,26310149:C:T,0.0634482887055947
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11048457,26310241:A:G,0.0634482887055947
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11534749,26312579:G:T,0.0583985805486991
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs11048458,26312652:C:T,0.0635898160281848
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs4963661,26314763:C:T,0.0634482887055947
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs4963979,26316031:G:T,0.0251625602080371
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1463679,26317236:G:T,0.0406126616048643
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs1027087,26317917:A:T,0.0608866767304261
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs7132434,26319629:A:G,0.061880584665824
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs2137564,26320417:A:G,0.023255908388699
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs2175723,26320742:A:G,0.0272335686663892
+Discovery T2D (DIAMANTE),BMI,All shared variants,Discovery T2D (DIAMANTE),1,rs10842708,26321934:A:G,0.0350999623935743
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs12814794,26287765:A:G,0.112321906947291
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs4963975,26290097:A:G,0.0919942273638186
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs11048447,26291164:G:T,0.0776797513349883
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs12829457,26296546:C:G,0.0219751661548793
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs718314,26300350:A:G,0.0470151654958044
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs10842703,26303255:A:T,0.0453526260194671
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs1872992,26304257:A:G,0.0462675314808064
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs1398676,26306487:C:T,0.0462675314808064
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs12227542,26309401:C:T,0.0462675314808064
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs11048456,26310149:C:T,0.0615919289074761
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs11048457,26310241:A:G,0.0615919289074761
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs11534749,26312579:G:T,0.0578633108752485
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs11048458,26312652:C:T,0.0412356822800752
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs4963661,26314763:C:T,0.0578633108752485
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs1027087,26317917:A:T,0.0406941323822271
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs7132434,26319629:A:G,0.0578633108752485
+MVP kidney malignancy,WHR,All shared variants,MVP kidney malignancy,1,rs10842708,26321934:A:G,0.0578633108752485
+MVP kidney malignancy,WHR,All shared variants,WHR,1,rs718314,26300350:A:G,0.0314159803914835
+MVP kidney malignancy,WHR,All shared variants,WHR,1,rs11048456,26310149:C:T,0.307901851319114
+MVP kidney malignancy,WHR,All shared variants,WHR,1,rs7132434,26319629:A:G,0.307901851319114
+MVP kidney malignancy,WHR,All shared variants,WHR,1,rs10842708,26321934:A:G,0.307901851319114
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs12814794,26287765:A:G,0.112321906947291
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs4963975,26290097:A:G,0.0919942273638186
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs11048447,26291164:G:T,0.0776797513349883
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs12829457,26296546:C:G,0.0219751661548793
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs718314,26300350:A:G,0.0470151654958044
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs10842703,26303255:A:T,0.0453526260194671
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs1872992,26304257:A:G,0.0462675314808064
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs1398676,26306487:C:T,0.0462675314808064
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs12227542,26309401:C:T,0.0462675314808064
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs11048456,26310149:C:T,0.0615919289074761
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs11048457,26310241:A:G,0.0615919289074761
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs11534749,26312579:G:T,0.0578633108752485
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs11048458,26312652:C:T,0.0412356822800752
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs4963661,26314763:C:T,0.0578633108752485
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs1027087,26317917:A:T,0.0406941323822271
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs7132434,26319629:A:G,0.0578633108752485
+MVP kidney malignancy,WHRadjBMI,All shared variants,MVP kidney malignancy,1,rs10842708,26321934:A:G,0.0578633108752485
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,1,rs11048456,26310149:C:T,0.500137177438694
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,1,rs10842708,26321934:A:G,0.500137177438694
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,2,rs9668810,26273487:C:T,0.395632132085222
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,2,rs9300169,26273738:A:G,0.395632132085222
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7959150,26275130:A:G,0.102246796558792
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7974900,26275744:C:T,0.0532213510415114
+MVP kidney malignancy,WHRadjBMI,All shared variants,WHRadjBMI,2,rs7975017,26275860:C:T,0.0412433266526258
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs12814794,26287765:A:G,0.0335377164707295
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs4963975,26290097:A:G,0.0396353474711354
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs718314,26300350:A:G,0.0425843610872361
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs10842703,26303255:A:T,0.0395804169481172
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs1872992,26304257:A:G,0.0406451619108008
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs2129869,26304717:A:T,0.0425546325541473
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs1398676,26306487:C:T,0.0412416490902225
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs11048454,26307112:A:C,0.0348947566918357
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs10743579,26308212:A:C,0.0349519124629388
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs12227542,26309401:C:T,0.0427159088128755
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs10842704,26310049:G:T,0.0367997173926017
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs11048456,26310149:C:T,0.0431747487355706
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs11048457,26310241:A:G,0.0431747487355706
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs11534749,26312579:G:T,0.0431956261592515
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs11048458,26312652:C:T,0.0421560476345378
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs4963661,26314763:C:T,0.0432081576130103
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs4963979,26316031:G:T,0.0368020687929812
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs10842705,26316083:A:G,0.0426218599761161
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs1027087,26317917:A:T,0.0432368409630196
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs10842707,26318431:C:T,0.0434303545566382
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs7132434,26319629:A:G,0.0420073937841238
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs2137564,26320417:A:G,0.041276878505497
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs2175723,26320742:A:G,0.0367437421638083
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,FinnGen R13 T2D,1,rs10842708,26321934:A:G,0.0414683247963121
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs718314,26300350:A:G,0.0476682004819584
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs10842703,26303255:A:T,0.0544952168509036
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs1872992,26304257:A:G,0.0646317620638779
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs1398676,26306487:C:T,0.0442779892251934
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs12227542,26309401:C:T,0.0412892007086637
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs11048456,26310149:C:T,0.0999797842515633
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs11048457,26310241:A:G,0.0461154163562086
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs11534749,26312579:G:T,0.204609594432077
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs11048458,26312652:C:T,0.0291405831120117
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs4963661,26314763:C:T,0.125320902058489
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs1027087,26317917:A:T,0.0446520591930486
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs7132434,26319629:A:G,0.0662745321234396
+FinnGen R13 T2D,Discovery kidney cancer,All shared variants,Discovery kidney cancer,1,rs10842708,26321934:A:G,0.110254763906232
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs12814794,26287765:A:G,0.0335339182443218
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs4963975,26290097:A:G,0.0396348404206851
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs718314,26300350:A:G,0.0425833419929135
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs10842703,26303255:A:T,0.0395795322347525
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs1872992,26304257:A:G,0.0406442292639092
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs2129869,26304717:A:T,0.0426028154052354
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs1398676,26306487:C:T,0.0412406897369853
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs11048454,26307112:A:C,0.0348846113468706
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs10743579,26308212:A:C,0.0349417484061823
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs12227542,26309401:C:T,0.0427148838931177
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs10842704,26310049:G:T,0.036788948635573
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs11048456,26310149:C:T,0.0431726807225358
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs11048457,26310241:A:G,0.0431726807225362
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs11534749,26312579:G:T,0.0431935567137077
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs11048458,26312652:C:T,0.0421506931890316
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs4963661,26314763:C:T,0.0432060873076725
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs4963979,26316031:G:T,0.0367912992667376
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs10842705,26316083:A:G,0.0426657913828908
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs1027087,26317917:A:T,0.0432357930217928
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs10842707,26318431:C:T,0.0434751296544881
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs7132434,26319629:A:G,0.0420054060519832
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs2137564,26320417:A:G,0.0412646463804027
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs2175723,26320742:A:G,0.0367329917181964
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,FinnGen R13 T2D,1,rs10842708,26321934:A:G,0.0414663742596532
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs12814794,26287765:A:G,0.0353837426603083
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs4963975,26290097:A:G,0.0271332216774564
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs718314,26300350:A:G,0.0326510967665064
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs10842703,26303255:A:T,0.036884625242674
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs1872992,26304257:A:G,0.0470361964548115
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs1398676,26306487:C:T,0.0306800397833024
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs12227542,26309401:C:T,0.0253800270468331
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs11048456,26310149:C:T,0.107033370038996
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs11048457,26310241:A:G,0.0423304228715573
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs11534749,26312579:G:T,0.216357891804183
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs11048458,26312652:C:T,0.0264123874562184
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs4963661,26314763:C:T,0.113301020923544
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs1027087,26317917:A:T,0.0492426175761946
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs7132434,26319629:A:G,0.0659986193932242
+FinnGen R13 T2D,Discovery ccRCC,All shared variants,Discovery ccRCC,1,rs10842708,26321934:A:G,0.116203615102378
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs12814794,26287765:A:G,0.0334162176563652
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs4963975,26290097:A:G,0.0397347322937295
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs718314,26300350:A:G,0.0425466250555917
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs10842703,26303255:A:T,0.0395397266676873
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs1872992,26304257:A:G,0.0406054773740543
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs2129869,26304717:A:T,0.0429296109445718
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs1398676,26306487:C:T,0.04120254807102
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs11048454,26307112:A:C,0.0348607969030811
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs10743579,26308212:A:C,0.0349180116095781
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs12227542,26309401:C:T,0.0426783102805779
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs10842704,26310049:G:T,0.036767803907056
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs11048456,26310149:C:T,0.0430715549981073
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs11048457,26310241:A:G,0.0430715549981073
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs11534749,26312579:G:T,0.0430924216571624
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs11048458,26312652:C:T,0.0418936224904755
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs4963661,26314763:C:T,0.0431049466573077
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs4963979,26316031:G:T,0.0367701579359899
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs10842705,26316083:A:G,0.0430669714939188
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs1027087,26317917:A:T,0.0431997934321414
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs10842707,26318431:C:T,0.0438857985750325
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs7132434,26319629:A:G,0.0419048278371911
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs2137564,26320417:A:G,0.0412504027618567
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs2175723,26320742:A:G,0.036711766178828
+FinnGen R13 T2D,WHR,All shared variants,FinnGen R13 T2D,1,rs10842708,26321934:A:G,0.0413660661646303
+FinnGen R13 T2D,WHR,All shared variants,WHR,1,rs718314,26300350:A:G,0.0323360106059255
+FinnGen R13 T2D,WHR,All shared variants,WHR,1,rs11048456,26310149:C:T,0.306825832752325
+FinnGen R13 T2D,WHR,All shared variants,WHR,1,rs7132434,26319629:A:G,0.306825832752325
+FinnGen R13 T2D,WHR,All shared variants,WHR,1,rs10842708,26321934:A:G,0.306825832752325
